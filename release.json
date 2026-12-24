@@ -9,6 +9,11 @@
    "step": "events",
    "file": "events-2a9f4c48.zip",
    "sha256": "2a9f4c480ad4f417aa1e24a3804a126842e7216c0909ed38c0b2f0941c055c09"
+  },
+  {
+   "step": "batch2",
+   "file": "batch2-2d01fa5a.zip",
+   "sha256": "2d01fa5ae24e273010a43a9bcfb299a78b0e34d6a68db478fab0692c97ddce6c"
   }
  ]
 }
