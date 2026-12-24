@@ -4,6 +4,11 @@
    "step": "batch1",
    "file": "batch1-5aebcb86.zip",
    "sha256": "5aebcb86452fc8f1b37afc6d841f33f181b269df1b9d32dd490d7465baee4d66"
+  },
+  {
+   "step": "events",
+   "file": "events-2a9f4c48.zip",
+   "sha256": "2a9f4c480ad4f417aa1e24a3804a126842e7216c0909ed38c0b2f0941c055c09"
   }
  ]
 }
