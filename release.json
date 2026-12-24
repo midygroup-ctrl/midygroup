@@ -14,6 +14,11 @@
    "step": "batch2",
    "file": "batch2-2d01fa5a.zip",
    "sha256": "2d01fa5ae24e273010a43a9bcfb299a78b0e34d6a68db478fab0692c97ddce6c"
+  },
+  {
+   "step": "batch3",
+   "file": "batch3-1b44c81e.zip",
+   "sha256": "1b44c81e64360fc792b6d85be8de09c79de5df954e4fbf4e75088606ee2f0f0c"
   }
  ]
 }
