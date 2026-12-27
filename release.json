@@ -54,6 +54,11 @@
    "step": "batch10",
    "file": "batch10-ded3929a.zip",
    "sha256": "ded3929af47833c7841428506b0bbcb26f9f9dec268b17eb8d38d83e36f1d493"
+  },
+  {
+   "step": "batch11",
+   "file": "batch11-b217759e.zip",
+   "sha256": "b217759ea2581b04686f8be683bd1071957ef318661421199166c1179f22be93"
   }
  ]
 }
