@@ -99,6 +99,11 @@
    "step": "batch19",
    "file": "batch19-d46cdc06.zip",
    "sha256": "d46cdc06e65112d6068ee5801549392e8117406bd3e27f0afad512b6e2e86402"
+  },
+  {
+   "step": "batch20",
+   "file": "batch20-7c47554e.zip",
+   "sha256": "7c47554e09d8b1e02c97fcd340be1100da47bd83f2b4dae5717cc014b6af72cf"
   }
  ]
 }
