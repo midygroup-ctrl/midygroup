@@ -4,6 +4,11 @@
    "step": "item1",
    "file": "item1-2f2afcf3.zip",
    "sha256": "2f2afcf35e95e9a8c0030014f525f24991b4f30884c44c8a08e0dde17f8fa3d1"
+  },
+  {
+   "step": "item2",
+   "file": "item2-cc6f65ed.zip",
+   "sha256": "cc6f65ed1c7b1ad8d3692f827d51c6c92e7b6f5cadbb04d1cdccac128fae5ac3"
   }
  ]
 }
