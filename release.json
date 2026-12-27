@@ -9,6 +9,11 @@
    "step": "item2",
    "file": "item2-cc6f65ed.zip",
    "sha256": "cc6f65ed1c7b1ad8d3692f827d51c6c92e7b6f5cadbb04d1cdccac128fae5ac3"
+  },
+  {
+   "step": "item3",
+   "file": "item3-21245cb6.zip",
+   "sha256": "21245cb6d77d1c4800d17f3428aeea50eb76ebf9075e7017a61274ca80fecfad"
   }
  ]
 }
