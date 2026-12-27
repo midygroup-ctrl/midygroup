@@ -14,6 +14,11 @@
    "step": "item3",
    "file": "item3-21245cb6.zip",
    "sha256": "21245cb6d77d1c4800d17f3428aeea50eb76ebf9075e7017a61274ca80fecfad"
+  },
+  {
+   "step": "item4",
+   "file": "item4-6f788476.zip",
+   "sha256": "6f7884768111c11ba56258453d4b5a073de3632200cbb9bcf11f8aa87fd82369"
   }
  ]
 }
