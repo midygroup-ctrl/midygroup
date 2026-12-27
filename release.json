@@ -89,6 +89,11 @@
    "step": "item18",
    "file": "item18-61d42260.zip",
    "sha256": "61d422605df3efa210cf4851ddcc4a1714fd3ec6acebbb33c9fcbaaec157cadf"
+  },
+  {
+   "step": "item19",
+   "file": "item19-46d19a43.zip",
+   "sha256": "46d19a43009e97ed8b527bba6071fd7bba6d02a213e5a59b9e2aa6cef818dd61"
   }
  ]
 }
