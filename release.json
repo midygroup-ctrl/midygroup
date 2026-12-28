@@ -139,6 +139,11 @@
    "step": "item30",
    "file": "item30-fbdcd8c4.zip",
    "sha256": "fbdcd8c4811d86855ba23435a9f37a7b02635c9ad39236b3af1068d26a0401b2"
+  },
+  {
+   "step": "item31",
+   "file": "item31-5a67686a.zip",
+   "sha256": "5a67686ab1797701a38e843c498f8230fa3942133aed965150f467f80fa30828"
   }
  ]
 }
