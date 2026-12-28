@@ -144,6 +144,11 @@
    "step": "batch28",
    "file": "batch28-719b8f46.zip",
    "sha256": "719b8f46c337b261e64a3bdc5806a4c82309cea2db2e0c366aba09e5e99388bc"
+  },
+  {
+   "step": "batch29",
+   "file": "batch29-b7252711.zip",
+   "sha256": "b725271119565bc32e5bfe0aef688fbf954e174c15120ac3de603d5e1300f4cc"
   }
  ]
 }
