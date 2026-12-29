@@ -194,6 +194,11 @@
    "step": "item41",
    "file": "item41-57f20d87.zip",
    "sha256": "57f20d872c89bfec67472f5b0007693ffac8179b05b74c2db597eff84751e41f"
+  },
+  {
+   "step": "item42",
+   "file": "item42-f36b1534.zip",
+   "sha256": "f36b15343ae3475c9f7e52ab9ba9bd25e8c914830147072acbc407acc24beb4a"
   }
  ]
 }
