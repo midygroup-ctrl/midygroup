@@ -304,6 +304,11 @@
    "step": "item63",
    "file": "item63-283a3ae0.zip",
    "sha256": "283a3ae0c0eed638eefb2d5cde8a5bdea1ca7caf85afe88d7eaefca046fddfac"
+  },
+  {
+   "step": "item64",
+   "file": "item64-0f4171a9.zip",
+   "sha256": "0f4171a9129abdfb2e36aed7272b0a1417909851e349a50573f3c51df7f51995"
   }
  ]
 }
