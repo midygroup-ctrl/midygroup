@@ -179,6 +179,11 @@
    "step": "batch35",
    "file": "batch35-57ec8208.zip",
    "sha256": "57ec8208a7b3ab8e498438be3e2d4a81c5e97086b914d18e209056ece95fda95"
+  },
+  {
+   "step": "batch36",
+   "file": "batch36-ee985a96.zip",
+   "sha256": "ee985a966c71cd82ea6e2fda6e1793f83beda5091f0e68cd308b67bc8f443bfc"
   }
  ]
 }
